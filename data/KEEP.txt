@@ -1,0 +1,2 @@
+SQLite database is created here automatically on first server start.
+Back up bloodwings.sqlite before replacing or migrating project files.
